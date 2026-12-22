@@ -8,6 +8,8 @@
 </p>
 
 # nimo MCP server: website uptime, speed and cron job monitoring for Claude, ChatGPT and Cursor
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-marvtub-nimo-mcp-90a2ecbd/badge.svg)](https://www.tensorblock.co/mcp/servers/github-marvtub-nimo-mcp-90a2ecbd)
+
 
 **Hear it from nimo, not your customers.** When a page gets slow, checkout
 breaks or a backup doesn't run, nimo tells you first, in plain words, with the
